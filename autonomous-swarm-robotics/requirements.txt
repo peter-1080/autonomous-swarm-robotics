@@ -1,0 +1,1 @@
+opencv-contrib-python\nnumpy\npupil-apriltags\n
